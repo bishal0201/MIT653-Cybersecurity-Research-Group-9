@@ -31,7 +31,7 @@
 ## Step 4: Literature map
 
 ```mermaid
-%%{init: {'themeVariables': {'fontSize': '20px'}}}%%
+%%{init: {'theme': 'neutral', 'themeVariables': {'fontSize': '20px'}}}%%
 flowchart TB
     A["<b>AI in EFL Learning and Teaching</b>"]
 
@@ -44,14 +44,4 @@ flowchart TB
     C --> C1["Better writing skills<br/>(Song, 2023)<br/><br/>Motivation and self-efficacy<br/>(Teng, 2024)<br/><br/>Instant feedback<br/>(Alshumaimeri, 2024)"]
     D --> D1["Over-reliance and accuracy<br/>(Song, 2023)<br/><br/>Privacy and ethics<br/>(Alshumaimeri, 2024)<br/><br/>Teacher readiness<br/>(Alshumaimeri, 2024)"]
     E --> E1["Oral skills under-researched<br/><br/>Long-term impact unknown<br/><br/>Small, single-context samples<br/><br/>Teacher training needed"]
-
-    style A fill:#1F4E79,color:#fff,stroke:#1F4E79
-    style B fill:#2E75B6,color:#fff,stroke:#2E75B6
-    style C fill:#548235,color:#fff,stroke:#548235
-    style D fill:#C55A11,color:#fff,stroke:#C55A11
-    style E fill:#7030A0,color:#fff,stroke:#7030A0
-    style B1 fill:#DEEAF6,stroke:#2E75B6
-    style C1 fill:#E2F0D9,stroke:#548235
-    style D1 fill:#FBE5D6,stroke:#C55A11
-    style E1 fill:#E4DFEC,stroke:#7030A0
 ```
