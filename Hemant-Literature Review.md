@@ -31,30 +31,27 @@
 ## Step 4: Literature map
 
 ```mermaid
-flowchart TD
-    A["AI in EFL learning and teaching"]
-    A --> B["AI tools and technologies"]
-    A --> C["Effects on learners"]
-    A --> D["Challenges and concerns"]
-    A --> E["Research gaps"]
+%%{init: {'themeVariables': {'fontSize': '20px'}}}%%
+flowchart TB
+    A["<b>AI in EFL Learning and Teaching</b>"]
 
-    B --> B1["Machine learning, deep learning<br/>Alshumaimeri & Alshememry, 2024"]
-    B --> B2["ChatGPT / chatbots<br/>Song & Song, 2023; Teng, 2024"]
+    A --> B["<b>AI Tools</b>"]
+    A --> C["<b>Effects on Learners</b>"]
+    A --> D["<b>Challenges</b>"]
+    A --> E["<b>Research Gaps</b>"]
 
-    C --> C1["Writing skills<br/>Song & Song, 2023"]
-    C --> C2["Motivation, self-efficacy, engagement<br/>Teng, 2024"]
-    C --> C3["Instant personalised feedback<br/>Alshumaimeri & Alshememry, 2024"]
+    B --> B1["ChatGPT and chatbots<br/>(Song, 2023; Teng, 2024)<br/><br/>Machine learning, translation<br/>(Alshumaimeri, 2024)"]
+    C --> C1["Better writing skills<br/>(Song, 2023)<br/><br/>Motivation and self-efficacy<br/>(Teng, 2024)<br/><br/>Instant feedback<br/>(Alshumaimeri, 2024)"]
+    D --> D1["Over-reliance and accuracy<br/>(Song, 2023)<br/><br/>Privacy and ethics<br/>(Alshumaimeri, 2024)<br/><br/>Teacher readiness<br/>(Alshumaimeri, 2024)"]
+    E --> E1["Oral skills under-researched<br/><br/>Long-term impact unknown<br/><br/>Small, single-context samples<br/><br/>Teacher training needed"]
 
-    D --> D1["Over-reliance and accuracy<br/>Song & Song, 2023"]
-    D --> D2["Privacy and ethics<br/>Alshumaimeri & Alshememry, 2024"]
-    D --> D3["Teacher readiness<br/>Alshumaimeri & Alshememry, 2024"]
-
-    E --> E1["Oral skills under-researched"]
-    E --> E2["Long-term impact, small samples"]
-    E --> E3["Teacher training"]
+    style A fill:#1F4E79,color:#fff,stroke:#1F4E79
+    style B fill:#2E75B6,color:#fff,stroke:#2E75B6
+    style C fill:#548235,color:#fff,stroke:#548235
+    style D fill:#C55A11,color:#fff,stroke:#C55A11
+    style E fill:#7030A0,color:#fff,stroke:#7030A0
+    style B1 fill:#DEEAF6,stroke:#2E75B6
+    style C1 fill:#E2F0D9,stroke:#548235
+    style D1 fill:#FBE5D6,stroke:#C55A11
+    style E1 fill:#E4DFEC,stroke:#7030A0
 ```
-
-
-
-
-
