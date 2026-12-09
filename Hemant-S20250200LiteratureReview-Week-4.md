@@ -80,6 +80,10 @@ The selected papers explain how AI and ML improve cybersecurity through automate
 
 ## Task 5: Literature Review Report
 
+### Abstract
+
+This review examines how artificial intelligence (AI) and machine learning (ML) support threat detection and attack mitigation in cybersecurity. It compares ten papers published between 2022 and 2025, selected through Google Scholar. The experimental studies evaluated models for detecting network intrusions, identifying malware and classifying phishing emails. The review papers also describe how automated analysis can help security teams respond to threats more quickly. Evidence for detection was stronger than evidence for mitigation because the experimental studies measured classification performance, while the benefits of faster response were mainly discussed in reviews. Future research should test models across real networks and measure detection accuracy, false alarms and response time while accounting for privacy and bias.
+
 ### Introduction
 
 Traditional security systems are effective against known threats but may struggle to detect emerging cyberattacks. AI and ML can improve cybersecurity by identifying unusual patterns, detecting threats and supporting automated responses [1], [2].
