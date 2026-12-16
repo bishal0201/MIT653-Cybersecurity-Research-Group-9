@@ -70,7 +70,3 @@ The key question for an organisation is whether a model helps people resolve gen
 
 [12] Md Al Amin, “[Artificial intelligence and machine learning algorithms are used to detect and prevent cyber threats as well as their potential impact on the future of cybersecurity practices](https://doi.org/10.5121/ijcsit.2025.17101),” *International Journal of Computer Science & Information Technology*, vol. 17, no. 1, pp. 1–16, 2025.
 
-## Use of AI
-
-I used ChatGPT to reorganise my Week 4 analysis and the group report around detection and response, edit the comparison table, check the reported results and format the references with DOI links.
-
