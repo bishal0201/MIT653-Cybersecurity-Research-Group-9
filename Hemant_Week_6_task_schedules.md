@@ -100,7 +100,7 @@ gantt
     axisFormat %d %b
     tickInterval 4day
     todayMarker off
-    topAxis
+
 
     section Hemant Subedi
     Project Planning       :t01, 2026-12-28, 2d
