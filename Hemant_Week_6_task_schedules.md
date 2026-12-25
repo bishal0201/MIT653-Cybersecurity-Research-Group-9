@@ -28,34 +28,173 @@ A phishing filter could catch most scams but still send genuine emails to the ju
 | 15. Abstract | Bishal Adhikari | 22 Jan 2027 | 25 Jan 2027 | Summarise the problem, method and purpose. |
 | 16. Final review | Abhisek Basnet | 27 Jan 2027 | 29 Jan 2027 | Merge drafts and get the whole group’s approval. |
 
-## Timeline
+## Research Proposal Timeline
+
+### Phase 1 – Research Planning and Literature Review
+**28 December 2026 – 12 January 2027**
 
 ```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 18px
+    background: "#FFFFFF"
+    primaryColor: "#D1D5DB"
+    primaryTextColor: "#1F2937"
+    primaryBorderColor: "#6B7280"
+    sectionBkgColor: "#E5E7EB"
+    altSectionBkgColor: "#F9FAFB"
+    sectionBkgColor2: "#E5E7EB"
+    taskBkgColor: "#CBD5E1"
+    taskBorderColor: "#64748B"
+    taskTextColor: "#111827"
+    taskTextOutsideColor: "#111827"
+    taskTextLightColor: "#111827"
+    taskTextDarkColor: "#111827"
+    gridColor: "#D1D5DB"
+    titleColor: "#1F2937"
+  gantt:
+    useMaxWidth: true
+    barHeight: 40
+    barGap: 14
+    topPadding: 50
+    leftPadding: 170
+    rightPadding: 60
+    fontSize: 17
+    sectionFontSize: 17
+    numberSectionStyles: 2
+---
 gantt
     dateFormat YYYY-MM-DD
     axisFormat %d %b
-    tickInterval 1week
+    tickInterval 2day
     todayMarker off
+
     section Bhanu Sapkota
-    1. Week 6 schedule :t1, 2026-12-28, 2d
-    8. Data collection :t8, 2027-01-13, 3d
-    10. Ethics and privacy :t10, 2027-01-18, 3d
-    13. Timeline and costs :t13, 2027-01-21, 2d
+    Schedule and GitHub Setup  :t1, 2026-12-28, 2d
+
     section Bishal Adhikari
-    2. Introduction :t2, 2026-12-30, 2d
-    6. Aim and questions :t6, 2027-01-08, 5d
-    12. Expected outcomes :t12, 2027-01-19, 3d
-    15. Abstract :t15, 2027-01-22, 4d
+    Introduction              :t2, 2026-12-30, 2d
+    Research Aims and Questions :t3, 2027-01-08, 5d
+
     section Abhisek Basnet
-    3. Problem statement :t3, 2026-12-30, 2d
-    7. Study design :t7, 2027-01-13, 2d
-    9. Analysis plan :t9, 2027-01-15, 5d
-    16. Final review :t16, 2027-01-27, 3d
+    Problem Statement         :t4, 2026-12-30, 2d
+
     section Hemant Subedi
-    4. Literature review :t4, 2026-12-30, 7d
-    5. Research gap :t5, 2027-01-06, 2d
-    11. Limitations :t11, 2027-01-18, 2d
-    14. References :t14, 2027-01-22, 4d
+    Literature Review         :t5, 2026-12-30, 7d
+    Research Gap              :t6, 2027-01-06, 2d
+```
+
+### Phase 2 – Research Methodology and Analysis
+**13 January 2027 – 22 January 2027**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 18px
+    background: "#FFFFFF"
+    primaryColor: "#D1D5DB"
+    primaryTextColor: "#1F2937"
+    primaryBorderColor: "#6B7280"
+    sectionBkgColor: "#E5E7EB"
+    altSectionBkgColor: "#F9FAFB"
+    sectionBkgColor2: "#E5E7EB"
+    taskBkgColor: "#CBD5E1"
+    taskBorderColor: "#64748B"
+    taskTextColor: "#111827"
+    taskTextOutsideColor: "#111827"
+    taskTextLightColor: "#111827"
+    taskTextDarkColor: "#111827"
+    gridColor: "#D1D5DB"
+    titleColor: "#1F2937"
+  gantt:
+    useMaxWidth: true
+    barHeight: 40
+    barGap: 14
+    topPadding: 50
+    leftPadding: 170
+    rightPadding: 60
+    fontSize: 17
+    sectionFontSize: 17
+    numberSectionStyles: 2
+---
+gantt
+    dateFormat YYYY-MM-DD
+    axisFormat %d %b
+    tickInterval 1day
+    todayMarker off
+
+    section Abhisek Basnet
+    Research Methodology      :t7, 2027-01-13, 2d
+    Data Analysis Plan        :t8, 2027-01-15, 5d
+
+    section Bhanu Sapkota
+    Data Collection           :t9, 2027-01-13, 3d
+    Ethical Considerations    :t10, 2027-01-18, 3d
+    Timeline and Budget       :t11, 2027-01-21, 2d
+
+    section Hemant Subedi
+    Research Limitations      :t12, 2027-01-18, 2d
+
+    section Bishal Adhikari
+    Expected Outcomes         :t13, 2027-01-19, 3d
+```
+
+### Phase 3 – Finalisation and Review
+**22 January 2027 – 29 January 2027**
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 18px
+    background: "#FFFFFF"
+    primaryColor: "#D1D5DB"
+    primaryTextColor: "#1F2937"
+    primaryBorderColor: "#6B7280"
+    sectionBkgColor: "#E5E7EB"
+    altSectionBkgColor: "#F9FAFB"
+    sectionBkgColor2: "#E5E7EB"
+    taskBkgColor: "#CBD5E1"
+    taskBorderColor: "#64748B"
+    taskTextColor: "#111827"
+    taskTextOutsideColor: "#111827"
+    taskTextLightColor: "#111827"
+    taskTextDarkColor: "#111827"
+    gridColor: "#D1D5DB"
+    titleColor: "#1F2937"
+  gantt:
+    useMaxWidth: true
+    barHeight: 40
+    barGap: 14
+    topPadding: 50
+    leftPadding: 170
+    rightPadding: 60
+    fontSize: 17
+    sectionFontSize: 17
+    numberSectionStyles: 2
+---
+gantt
+    dateFormat YYYY-MM-DD
+    axisFormat %d %b
+    tickInterval 1day
+    todayMarker off
+
+    section Hemant Subedi
+    References and Citations  :t14, 2027-01-22, 4d
+
+    section Bishal Adhikari
+    Abstract Preparation      :t15, 2027-01-22, 4d
+
+    section Abhisek Basnet
+    Compilation and Review    :t16, 2027-01-27, 3d
 ```
 
 The dates include the start and end day of each task. Each lead drafts their sections and shares them for group review.
